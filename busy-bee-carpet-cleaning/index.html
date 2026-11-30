@@ -14,7 +14,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Busy Bee Carpet Cleaning", "telephone": "+14046255019", "url": "https://ljdesigns88.github.io/previews/busy-bee-carpet-cleaning/", "areaServed": "West Georgia", "image": "https://ljdesigns88.github.io/previews/busy-bee-carpet-cleaning/img/hero-1100.webp", "email": "Wthomas1254@gmail.com", "openingHours": ["Mo 08:00-21:00", "Tu 08:00-21:00", "We 08:00-21:00", "Th 08:00-21:00", "Fr 08:00-21:00", "Sa 08:00-14:00", "Su 08:00-12:00"]}</script>
 <link rel="preload" as="image" href="img/hero-1100.webp" imagesrcset="img/hero-1100.webp 1100w, img/hero-800.webp 800w" imagesizes="100vw">
 <style>
-:root{--p:#1f3a68;--a:#f4c20d;--at:#7f6507;--ap:#f4c20d;--pt:#1f3a68;--d:#111d33;--l:#fbf9f2;--onp:#ffffff;--ona:#141414;--r:18px;--hf:'Nunito', system-ui, sans-serif;--bf:'Nunito', system-ui, sans-serif;--line:color-mix(in srgb,var(--d) 10%,transparent)}
+:root{--p:#1f3a68;--a:#f4c20d;--ab:#f4c20d;--onab:#141414;--at:#7f6507;--ap:#f4c20d;--pt:#1f3a68;--d:#111d33;--l:#fbf9f2;--onp:#ffffff;--ona:#141414;--r:18px;--hf:'Nunito', system-ui, sans-serif;--bf:'Nunito', system-ui, sans-serif;--line:color-mix(in srgb,var(--d) 10%,transparent)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font:17px/1.65 var(--bf);color:var(--d);background:var(--l);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
@@ -43,7 +43,7 @@ header.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--l
 .top nav a:hover{opacity:1}
 .top .short{display:inline}.top .full{display:none}
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--a);color:var(--ona);font:700 1rem/1 var(--bf);text-decoration:none;border:2px solid transparent;white-space:nowrap;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--a) 80%,black);transition:transform .15s,box-shadow .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--ab);color:var(--onab);font:700 1rem/1 var(--bf);text-decoration:none;border:2px solid transparent;white-space:nowrap;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--a) 80%,black);transition:transform .15s,box-shadow .2s}
 .btn:hover{transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:inherit;border-color:color-mix(in srgb,currentColor 55%,transparent);box-shadow:none}
 .btn.sm{min-height:42px;padding:0 18px;font-size:.92rem}
@@ -114,8 +114,25 @@ section{padding:72px 0}
 .rv figcaption{display:flex;align-items:center;gap:12px}
 .av{width:40px;height:40px;border-radius:50%;background:var(--p);color:var(--onp);display:grid;place-items:center;font-weight:800}
 .rv small{display:block;opacity:.6;font-size:.82rem}
+/* quote form */
+.quote-form{display:grid;gap:18px;max-width:860px}
+.qgrid{display:grid;gap:14px}
+.qf{display:grid;gap:6px}
+.qf label{font-weight:600;font-size:.95rem}
+.qf input,.qf textarea,.qf select{font:inherit;min-height:48px;padding:12px 14px;border-radius:12px;border:1.5px solid color-mix(in srgb,var(--d) 22%,transparent);background:#fff;color:var(--d);width:100%}
+.qf textarea{min-height:120px;resize:vertical}
+.qf input:focus,.qf textarea:focus,.qf select:focus{outline:3px solid var(--at);outline-offset:1px;border-color:transparent}
+.qp{font-weight:500;opacity:.75}
+.est{border:1.5px dashed color-mix(in srgb,var(--p) 35%,transparent);border-radius:14px;padding:16px 18px}
+.est legend{font-weight:800;padding:0 6px}
+.est-line{margin-top:12px;font-size:1.05rem}
+.est-line strong{font:800 1.5rem/1 var(--hf);color:var(--pt);margin-left:6px}
+.est-note,.q-note{font-size:.88rem;opacity:.75}
+.q-done{font-weight:700;color:#13803b}
+.quote-form .btn{justify-self:start}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 /* cta band */
-.band{background:var(--a);color:var(--ona);padding:54px 0}
+.band{background:var(--ab);color:var(--onab);padding:54px 0}
 .band .wrap{display:grid;gap:18px;align-items:center}
 .band h2{font-size:clamp(1.7rem,5vw,2.6rem);font-weight:800}
 .band .btn{background:var(--d);color:#fff;box-shadow:none}
@@ -160,6 +177,8 @@ footer .credit{opacity:.55;margin-top:14px;padding-top:14px;border-top:1px solid
  .rvs{grid-template-columns:repeat(3,1fr)}
  .band .wrap{grid-template-columns:1fr auto}
  .visit-grid{grid-template-columns:1fr 1fr}
+ .qgrid{grid-template-columns:1fr 1fr}
+ .qf.wide{grid-column:1/-1}
  section{padding:96px 0}
  .bar{display:none}
  footer{padding-bottom:46px}
@@ -170,7 +189,7 @@ footer .credit{opacity:.55;margin-top:14px;padding-top:14px;border-top:1px solid
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
  <a href="#" style="text-decoration:none"><span class="wordmark">Busy Bee Carpet Cleaning</span></a>
- <nav><a href="#services">Prices</a><a href="#reviews">Reviews</a><a href="#visit">Get in touch</a></nav>
+ <nav><a href="#services">Prices</a><a href="#reviews">Reviews</a><a href="#quote">Free quote</a><a href="#visit">Get in touch</a></nav>
  <a class="btn sm" href="tel:+14046255019"><span class="full">Call 404-625-5019</span><span class="short">Call</span></a>
 </div></header>
 
@@ -196,6 +215,11 @@ footer .credit{opacity:.55;margin-top:14px;padding-top:14px;border-top:1px solid
 </div></section>
 
 <section style="padding-top:0"><div class="wrap"><div class="gallery reveal"><figure class="g wide"><img src="img/photo1-800.webp" srcset="img/photo1-800.webp 800w" sizes="(min-width:760px) 33vw, 50vw" width="800" height="800" alt="Busy Bee Carpet Cleaning photo" loading="lazy" decoding="async"></figure><figure class="g"><img src="img/photo2-825.webp" srcset="img/photo2-825.webp 825w" sizes="(min-width:760px) 33vw, 50vw" width="825" height="1100" alt="Busy Bee Carpet Cleaning photo" loading="lazy" decoding="async"></figure><figure class="g"><img src="img/photo3-1067.webp" srcset="img/photo3-1067.webp 1067w, img/photo3-800.webp 800w" sizes="(min-width:760px) 33vw, 50vw" width="1067" height="800" alt="Busy Bee Carpet Cleaning photo" loading="lazy" decoding="async"></figure></div></div></section>
+
+<section id="quote" style="padding-top:0"><div class="wrap">
+ <div class="sec-h reveal"><p class="eyebrow">Free quote</p><h2>Get a free quote</h2><p>Use the calculator for a quick estimate from our price list, then send your request.</p></div>
+ <form class="quote-form panel reveal" onsubmit="event.preventDefault();document.getElementById('q-done').hidden=false;"><div class="qgrid"><div class="qf"><label for="q-name">Name *</label><input id="q-name" name="name" type="text" autocomplete="name" required></div><div class="qf"><label for="q-phone">Phone *</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" required></div><div class="qf"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div><div class="qf wide"><label for="q-details">What do you need? *</label><textarea id="q-details" name="details" rows="4" required></textarea></div></div><fieldset class="est"><legend>Instant estimate</legend><div class="qgrid"><div class="qf"><label for="q-est-areas">Carpet areas (rooms/halls) <span class="qp">(price list)</span></label><input id="q-est-areas" name="Carpet areas (rooms/halls)" type="number" min="0" step="1" inputmode="numeric" value="0" data-tiers="{&quot;3&quot;: 90, &quot;4&quot;: 100, &quot;5&quot;: 120, &quot;6&quot;: 140, &quot;7&quot;: 160, &quot;8&quot;: 180, &quot;9&quot;: 200}" data-extra="20" data-price="0"></div><div class="qf"><label for="q-est-stairs">Staircases (up to 15 stairs) <span class="qp">($30 each)</span></label><input id="q-est-stairs" name="Staircases (up to 15 stairs)" type="number" min="0" step="1" inputmode="numeric" value="0" data-price="30"></div><div class="qf"><label for="q-est-pet">Pet odor enzyme (rooms) <span class="qp">($15 each)</span></label><input id="q-est-pet" name="Pet odor enzyme (rooms)" type="number" min="0" step="1" inputmode="numeric" value="0" data-price="15"></div><div class="qf"><label for="q-est-scotch">Scotchgard (areas) <span class="qp">($15 each)</span></label><input id="q-est-scotch" name="Scotchgard (areas)" type="number" min="0" step="1" inputmode="numeric" value="0" data-price="15"></div><div class="qf"><label for="q-est-sofa">Sofa &amp; love seat sets <span class="qp">($185 each)</span></label><input id="q-est-sofa" name="Sofa &amp; love seat sets" type="number" min="0" step="1" inputmode="numeric" value="0" data-price="185"></div><div class="qf"><label for="q-est-sectional">Sectional sofas <span class="qp">($200 each)</span></label><input id="q-est-sectional" name="Sectional sofas" type="number" min="0" step="1" inputmode="numeric" value="0" data-price="200"></div></div><p class="est-line">Estimated total (final price confirmed by Busy Bee Carpet Cleaning): <strong id="est-total">$0</strong></p><p class="est-note">$90 minimum covers up to 3 areas. Medium to heavy soil and oversize rooms (over 250 sq ft) cost extra.</p><input type="hidden" name="Estimated total" id="est-hidden" value="$0"></fieldset><button class="btn" type="submit">Request my free quote</button><p class="q-note">Preview: at launch, quote requests go straight to your email.</p><p id="q-done" class="q-done" role="status" hidden>Thanks! On the live site, this request goes straight to Busy Bee Carpet Cleaning.</p></form>
+</div></section>
 
 <section class="reviews" id="reviews"><div class="wrap">
  <p class="eyebrow">Reviews</p><h2 class="sr">What customers say about Busy Bee Carpet Cleaning</h2>
@@ -234,6 +258,7 @@ Brandon was so kind and professional and made the whole experience so easy. Grea
 <div class="bar"><a class="btn" href="tel:+14046255019"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 404-625-5019</a></div>
 <script>
 document.documentElement.classList.add('js');
+(function(){var ins=document.querySelectorAll('.est input[data-price]'),out=document.getElementById('est-total'),hid=document.getElementById('est-hidden'),min=90.0;function u(){var t=0;ins.forEach(function(i){var q=parseFloat(i.value);if(!(q>0))return;if(i.dataset.tiers){var T=JSON.parse(i.dataset.tiers),ks=Object.keys(T).map(Number).sort(function(a,b){return a-b}),mx=ks[ks.length-1],ex=parseFloat(i.dataset.extra)||0,v;if(q<=ks[0])v=T[ks[0]];else if(T[q]!==undefined)v=T[q];else if(q>mx)v=T[mx]+(q-mx)*ex;else{var lo=ks.filter(function(k){return k<=q}).pop();v=T[lo]}t+=v}else{var p=parseFloat(i.dataset.price);if(p>=0)t+=q*p}});if(t>0&&t<min)t=min;var s='$'+(Math.round(t*100)/100).toLocaleString();out.textContent=s;hid.value=s}ins.forEach(function(i){i.addEventListener('input',u)});u()})();
 (function(){var d=(new Date().getDay()+6)%7,l=document.querySelector('.hours li[data-day="'+d+'"]');if(l)l.classList.add('today');
 var S=[[480, 1260], [480, 1260], [480, 1260], [480, 1260], [480, 1260], [480, 840], [480, 720]],st=document.getElementById('status');
 if(S&&st){var n=new Date(),m=n.getHours()*60+n.getMinutes(),t=S[d],y=S[(d+6)%7],f=function(x){x=x%1440;var h=Math.floor(x/60),mm=x%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mm?':'+(mm<10?'0':'')+mm:'')+' '+ap};
